@@ -6,7 +6,7 @@ Este projeto consiste na análise estatística descritiva e auditoria de qualida
 
 O objetivo principal da análise é fornecer subsídios técnicos confiáveis para calibrar alertas de eventos extremos (ondas de calor/frio, chuvas intensas e rajadas de vento) e orientar a manutenção preventiva dos sensores da rede.
 
-> *Atividade baseada em exercício proposto no Bootcamp de Análise de Dados da Generation-Brasil, sob supervisão do professor Luyz Chiavini.*
+Atividade baseada em exercício proposto no Bootcamp de Análise de Dados da Generation-Brasil, sob supervisão do professor [Luyz Chiavini](https://github.com/ChiaviniK).
 
 ## O que foi feito passo a passo
 
